@@ -267,3 +267,5 @@ security content &amp; knowledge base
 - [What Wealthy People Do Before 9 AM That Broke People Do Never](https://medium.com/@soloblood77/what-wealthy-people-do-before-9-am-that-broke-people-do-never-a183febebd1c)
 
 - [SDLC Clearly Explained](https://blog.levelupcoding.com/p/sdlc-clearly-explained)
+
+- [Learn These 5 AI Skills Before 2027](https://medium.com/illumination/learn-these-5-ai-skills-before-2027-a6437ec4d7b6)

@@ -269,3 +269,5 @@ security content &amp; knowledge base
 - [SDLC Clearly Explained](https://blog.levelupcoding.com/p/sdlc-clearly-explained)
 
 - [Learn These 5 AI Skills Before 2027](https://medium.com/illumination/learn-these-5-ai-skills-before-2027-a6437ec4d7b6)
+
+- [Please Start Writing. It'll Change Your Life](https://www.noorman.blog/p/please-start-writing-itll-change)

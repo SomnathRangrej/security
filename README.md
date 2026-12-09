@@ -271,3 +271,5 @@ security content &amp; knowledge base
 - [Learn These 5 AI Skills Before 2027](https://medium.com/illumination/learn-these-5-ai-skills-before-2027-a6437ec4d7b6)
 
 - [Please Start Writing. It'll Change Your Life](https://www.noorman.blog/p/please-start-writing-itll-change)
+
+- [Why verification, not generation, is your secret to AI coding ROI](https://thenewstack.io/ai-code-verification-gap/)

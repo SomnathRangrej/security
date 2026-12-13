@@ -273,3 +273,5 @@ security content &amp; knowledge base
 - [Please Start Writing. It'll Change Your Life](https://www.noorman.blog/p/please-start-writing-itll-change)
 
 - [Why verification, not generation, is your secret to AI coding ROI](https://thenewstack.io/ai-code-verification-gap/)
+
+- [10 subjects you must educate yourself on + free resources.](https://betteryounotes.substack.com/p/10-subjects-you-must-educate-yourself)

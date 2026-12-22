@@ -275,3 +275,5 @@ security content &amp; knowledge base
 - [Why verification, not generation, is your secret to AI coding ROI](https://thenewstack.io/ai-code-verification-gap/)
 
 - [10 subjects you must educate yourself on + free resources.](https://betteryounotes.substack.com/p/10-subjects-you-must-educate-yourself)
+
+- [The uncomfortable truth about vibe coding](https://developers.redhat.com/articles/2026/02/17/uncomfortable-truth-about-vibe-coding)

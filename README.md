@@ -281,3 +281,5 @@ security content &amp; knowledge base
 - [Four Habits That Will Help You Flourish in the Age of AI](https://www.linkedin.com/pulse/four-habits-help-you-flourish-age-ai-ravi-venkatesan-j1lle/)
 
 - [11 Charts the AI Industry Doesn’t Want You to See](https://medium.com/@albertoromgar/11-charts-the-ai-industry-doesnt-want-you-to-see-55a73805cf5b)
+
+- [Prompt library](https://code.claude.com/docs/en/prompt-library)
